@@ -1,0 +1,16 @@
+SensorLock includes Vosk Android 0.3.75 and the unmodified US English model
+vosk-model-small-en-us-0.15, both distributed under the Apache License 2.0.
+The license text is included in VOSK-LICENSE.txt.
+
+Vosk API
+Copyright 2019 Alpha Cephei Inc.
+https://github.com/alphacep/vosk-api
+
+US English model for mobile Vosk applications
+Copyright 2020 Alpha Cephei Inc
+https://alphacephei.com/vosk/models
+https://alphacephei.com/vosk/models/vosk-model-small-en-us-0.15.zip
+The original model README is included in the model directory.
+
+Java Native Access (JNA) 5.18.1 is used under the Apache License 2.0.
+https://github.com/java-native-access/jna
